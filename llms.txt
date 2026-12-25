@@ -1,0 +1,26 @@
+# Kudex Software
+
+> Kudex Software is a mobile app and software development company that builds fast, scalable native Android apps, cross-platform mobile apps (iOS & Android), full-stack web applications, and startup MVPs using Kotlin, Jetpack Compose, Flutter, React Native, Python, and Next.js for startups and growing businesses.
+
+## Services
+
+- [Services Overview](https://kudexsoftware.com/services/): Detailed breakdown of custom mobile app, web software, and startup MVP development services delivered by Kudex Software.
+- [MVP Development](https://kudexsoftware.com/services/#mvp-development): Rapid, lean product builds that take startup ideas from validated concept to launch-ready version one.
+- [Native Android Apps](https://kudexsoftware.com/services/#native-android): High-performance Android applications engineered with Kotlin and Jetpack Compose for modern devices.
+- [Cross-Platform Mobile Apps](https://kudexsoftware.com/services/#cross-platform): Single-codebase iOS and Android apps built with Flutter and React Native to speed up time to market.
+- [Full-Stack Web Apps](https://kudexsoftware.com/services/#web-apps): Fast, SEO-friendly web applications and REST/GraphQL APIs built with Next.js and Python.
+
+## Upcoming Products
+
+- [Kudex Apps Overview](https://kudexsoftware.com/products/): Explore upcoming in-house consumer Android applications launching first on the Google Play Store.
+- [IPO Details App](https://kudexsoftware.com/products/#ipo-details-app): A clean, real-time tracker for upcoming IPOs, allotment status, key dates, and market insights.
+- [Smart Image Editor App](https://kudexsoftware.com/products/#smart-image-editor-app): A fast, intuitive Android photo editing app for quick enhancements, filters, and everyday edits.
+- [Gaming Cheat Codes & Companion App](https://kudexsoftware.com/products/#gaming-companion-app): An instant, offline-friendly reference guide for popular open-world game cheat codes, tips, and shortcuts.
+
+## Company
+
+- [Home](https://kudexsoftware.com/): Overview of Kudex Software, core services, upcoming Google Play apps, FAQs, and project inquiry options.
+- [About Us](https://kudexsoftware.com/about/): Learn about Kudex Software's builder-driven studio story and core values of clean architecture, user-first design, transparent communication, and on-time delivery.
+- [Contact](https://kudexsoftware.com/contact/): Start a project or send a general inquiry to contact@kudexsoftware.com.
+- [Privacy Policy](https://kudexsoftware.com/privacy/): Privacy practices for the Kudex Software website, waitlist signups, and Google Play apps.
+- [Terms of Service](https://kudexsoftware.com/terms/): Terms governing use of the Kudex Software website, services, and upcoming consumer applications.

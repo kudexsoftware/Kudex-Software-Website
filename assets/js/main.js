@@ -90,7 +90,7 @@
         "Thanks, " +
         name.replace(/</g, "&lt;") +
         "! Your inquiry draft is ready. Since this is a static demo form, you can also send it directly via " +
-        "<a href=\"mailto:contact@kudexsoftware.com?subject=" +
+        "<a href=\"mailto:kudexsoftware@gmail.com?subject=" +
         subject +
         "&amp;body=" +
         body +

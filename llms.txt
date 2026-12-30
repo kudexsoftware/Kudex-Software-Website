@@ -21,6 +21,6 @@
 
 - [Home](https://kudexsoftware.com/): Overview of Kudex Software, core services, upcoming Google Play apps, FAQs, and project inquiry options.
 - [About Us](https://kudexsoftware.com/about/): Learn about Kudex Software's builder-driven studio story and core values of clean architecture, user-first design, transparent communication, and on-time delivery.
-- [Contact](https://kudexsoftware.com/contact/): Start a project or send a general inquiry to contact@kudexsoftware.com.
+- [Contact](https://kudexsoftware.com/contact/): Start a project or send a general inquiry to kudexsoftware@gmail.com.
 - [Privacy Policy](https://kudexsoftware.com/privacy/): Privacy practices for the Kudex Software website, waitlist signups, and Google Play apps.
 - [Terms of Service](https://kudexsoftware.com/terms/): Terms governing use of the Kudex Software website, services, and upcoming consumer applications.

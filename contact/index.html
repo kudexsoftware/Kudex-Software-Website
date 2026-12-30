@@ -90,7 +90,9 @@
           <h2 id="inquiry-heading" style="font-size:1.55rem;margin-bottom:0.4rem;">Project Inquiry Form</h2>
           <p style="margin-bottom:1.65rem;">Fill out the details below and we'll follow up with practical next steps.</p>
 
-          <form id="project-inquiry-form" novalidate>
+          <form id="project-inquiry-form" action="https://formsubmit.co/kudexsoftware@gmail.com" method="POST" novalidate>
+            <input type="hidden" name="_subject" value="New Project Inquiry — Kudex Software">
+            <input type="hidden" name="_template" value="table">
             <div class="form-group">
               <label for="contact-name" class="form-label">Name</label>
               <input id="contact-name" name="name" type="text" class="form-control" placeholder="Your full name" autocomplete="name" required>
